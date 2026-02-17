@@ -50,9 +50,8 @@ img{
 </div>
 
 <script>
-const MEME_URL = "meme.jpg";
+const MEME_URL = "meme.jpg?v=" + Date.now();
 
-// delay random biar keliatan natural (3–5 detik)
 const delay = Math.floor(Math.random() * 2000) + 3000;
 
 setTimeout(() => {
@@ -60,6 +59,7 @@ setTimeout(() => {
     `<img src="${MEME_URL}" alt="Got ya 😈">`;
 }, delay);
 </script>
+
 
 </body>
 </html>
