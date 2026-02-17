@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WiFi Authentication</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#0b0b0b;
+  color:white;
+  font-family:Arial, sans-serif;
+  flex-direction:column;
+}
+
+.loader{
+  font-size:22px;
+  letter-spacing:1px;
+}
+
+.dots::after{
+  content:"";
+  animation:dots 1.5s infinite;
+}
+
+@keyframes dots{
+  0%   { content:""; }
+  25%  { content:"."; }
+  50%  { content:".."; }
+  75%  { content:"..."; }
+  100% { content:""; }
+}
+
+img{
+  max-width:90%;
+  max-height:90vh;
+}
+</style>
+</head>
+
+<body>
+
+<div id="connecting" class="loader">
+  Connecting<span class="dots"></span>
+</div>
+
+<script>
+const MEME_URL = "meme.jpg";
+
+// delay random biar keliatan natural (3–5 detik)
+const delay = Math.floor(Math.random() * 2000) + 3000;
+
+setTimeout(() => {
+  document.body.innerHTML =
+    `<img src="${MEME_URL}" alt="Got ya 😈">`;
+}, delay);
+</script>
+
+</body>
+</html>
